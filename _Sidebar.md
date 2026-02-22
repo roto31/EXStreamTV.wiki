@@ -1,6 +1,7 @@
 # Documentation
 
 * [[Home]]
+* [[Platform-Guide]]
 
 **Getting Started**
 * [[Installation]]
@@ -20,9 +21,26 @@
 **Reference**
 * [[API-Reference]]
 * [[System-Design]]
+* [[Architecture]]
+* [[Streaming-Internals]]
+* [[HDHomeRun-Emulation]]
+* [[Metadata-And-XMLTV]]
+* [[AI-Agent-And-Containment]]
+* [[Restart-Safety-Model]]
+* [[Observability]]
+* [[Troubleshooting]]
+* [[Log-Interpretation]]
 * [[Tunarr-DizqueTV-Integration]]
 * [[Distribution]]
 * [[Build-Progress]]
+
+**Operations**
+* [[Operational-Guide]]
+* [[Feature-Flags]]
+* [[Invariants]]
+* [[CI-CD-And-Testing]]
+* [[Deployment]]
+* [[Production-Certification]]
 
 **Changelog & Migration**
 * [[Changelog]]

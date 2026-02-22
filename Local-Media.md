@@ -506,4 +506,4 @@ ls -la /path/to/media
 
 - [Quick Start Guide](QUICK_START.md)
 - [Hardware Transcoding](HW_TRANSCODING.md)
-- [API Reference](Home)
+- [API Reference](API-Reference)

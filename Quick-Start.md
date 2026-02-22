@@ -286,7 +286,7 @@ Now that you have a working channel:
 1. **[Configure AI](AI_SETUP.md)** - Set up AI-assisted channel creation
 2. **[Add more content](LOCAL_MEDIA.md)** - Connect local libraries or streaming sources
 3. **[Enable hardware transcoding](HW_TRANSCODING.md)** - Reduce CPU usage
-4. **[Create a schedule](Home)** - Program your channels like real TV
+4. **[Create a schedule](API-Reference)** - Program your channels like real TV
 5. **[Use the macOS app](MACOS_APP_GUIDE.md)** - Native player and keyboard shortcuts
 6. **[Customize your setup](System-Design)** - Advanced configuration
 

@@ -377,4 +377,4 @@ After completing onboarding:
 1. [Create more channels](QUICK_START.md#creating-your-first-channel)
 2. [Configure AI in detail](AI_SETUP.md)
 3. [Enable hardware transcoding](HW_TRANSCODING.md)
-4. [Set up schedules](Home)
+4. [Set up schedules](API-Reference)

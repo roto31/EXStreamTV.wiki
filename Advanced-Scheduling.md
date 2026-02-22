@@ -501,4 +501,4 @@ stats = scheduler.get_stats(channel_id=1)
 - [Channel Creation Guide](CHANNEL_CREATION_GUIDE.md) - Basic channel setup
 - [Tunarr/dizqueTV Integration](Tunarr-DizqueTV-Integration) - Technical details
 - [Streaming Stability](STREAMING_STABILITY.md) - Streaming features
-- [API Reference](Home) - Complete API documentation
+- [API Reference](API-Reference) - Complete API documentation
