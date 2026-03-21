@@ -410,4 +410,4 @@ To restart the setup wizard:
 - [Quick Start Guide](QUICK_START.md) - Create your first channel
 - [Installation Guide](INSTALLATION.md) - Platform-specific setup
 
-**Last Revised:** 2026-03-01
+**Last Revised:** 2026-03-20

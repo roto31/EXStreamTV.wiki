@@ -513,4 +513,4 @@ After installation:
 4. [Configure Hardware Transcoding](HW_TRANSCODING.md) - Enable GPU acceleration
 5. [Add Local Media](LOCAL_MEDIA.md) - Connect your media libraries
 
-**Last Revised:** 2026-03-01
+**Last Revised:** 2026-03-20
