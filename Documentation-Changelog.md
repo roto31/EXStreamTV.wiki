@@ -2,7 +2,23 @@
 
 All notable changes to the Documentation component will be documented in this file.
 
-**Last Revised:** 2026-03-21
+**Last Revised:** 2026-03-22
+
+## [2.6.0] - 2026-03-22 (doc parity, LL-036, verify script)
+
+### Added
+- **`scripts/verify_wiki_confluence_docs.py`** — checks every **`SIDEBAR_STEMS`** wiki page exists; counts Mermaid; **`--kroki`** validates Kroki renders; optional **`--warn-thin`** for sparse pages.
+- **`.cursor/rules/exstreamtv-documentation-parity.mdc`** — **RULE DOC-07** (GitHub Wiki + Confluence dual publish), **RULE DOC-08** (mandatory verify before “done”).
+- **`.cursor/skills/exstreamtv-documentation-parity/SKILL.md`** — agent workflow for 100% documentation completion on both surfaces.
+
+### Changed
+- **`docs/LESSONS_LEARNED.md`** — **LL-036** (missing Mermaid / blank Confluence vs wiki); stats **36** lessons.
+- **`EXStreamTV.wiki/CI-CD-And-Testing.md`**, **`Deployment.md`** — expanded hub text so pages are not mistaken for empty stubs.
+- **`AGENTS.md`**, **`docs/confluence/README.md`**, Confluence publish skill — pointers to parity rule and verify script.
+
+### Also this date (earlier 2026-03-22 publish hardening)
+- **`docs/LESSONS_LEARNED.md`** — **LL-031–LL-035** (Confluence REST vs MCP, uv, titles, **415** multipart fix, root **400** reuse).
+- **`scripts/publish_confluence_wiki_tree.py`** / **`publish_confluence_mirror.py`**, **`.env.example`**, Confluence rule/skill updates; ESTV republish for Mermaid SVG attachments.
 
 ## [2.6.0] - 2026-03-21 (documentation, Mermaid, wiki sync)
 
